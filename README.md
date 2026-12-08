@@ -1,3 +1,16 @@
+> [!WARNING]
+> **This repository is no longer maintained.**
+>
+> `apcore-cli` has been migrated and consolidated into **[apstack/apcore-kit](https://github.com/apstack/apcore-kit)**, the unified repository for APCore Toolkit, MCP, A2A, and CLI across Python, TypeScript, and Rust.
+>
+> This repository is kept for historical reference only and will not receive further updates, bug fixes, security patches, or releases. Please open all issues, discussions, and pull requests in the new repository.
+>
+> - **New repository:** [apstack/apcore-kit](https://github.com/apstack/apcore-kit)
+> - **Documentation:** [kit.apstack.org/cli/](https://kit.apstack.org/cli/)
+> - **Migration guide:** [Upgrade to the unified SDK](https://kit.apstack.org/migration/unified-sdk/)
+
+---
+
 <div align="center">
   <img src="./apcore-cli-logo.svg" alt="apcore-cli logo" width="200"/>
 </div>
